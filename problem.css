@@ -1,0 +1,352 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    background-image: url(assets/img/bgAsset\ 1.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+@keyframes pop {
+  0% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.2;
+  }
+  100% {
+    scale: 1;
+  }
+}
+
+.pop-animation {
+  animation: pop 2s infinite;
+}
+
+
+
+
+/* ✅ Video Button */
+#videobtn {
+    position: absolute;
+    width: 4vw;          /* Adjust size */
+    top: 42%;            /* Slightly below t3 */
+    left: 89%;           /* Same X position as t3 */
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#videobtn2 {
+    position: absolute;
+    width: 4vw;          /* Adjust size */
+    top: 40%;            /* Slightly below t3 */
+    left: 10%;           /* Same X position as t3 */
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 1000;
+}
+
+/* ✅ Video Popup */
+.video-wrapper {
+    position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999999;
+  backdrop-filter: blur(0.5vw);
+}
+
+.title-with-video {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* space between title and button */
+}
+
+.small-video-btn {
+    width: 40px; 
+    height: 40px; 
+    cursor: pointer;
+}
+
+.video-wrapper.hidden {
+  display: none;
+}
+
+.video-wrapper video {
+  width: 50vw;        /* responsive instead of fixed px */
+  max-width: 700px;    /* prevents it from being too large */
+  border-radius: 1vw; /* ~10px */
+  box-shadow: 0 0 2vw rgba(0, 0, 0, 0.7);
+}
+
+/* Close Button */
+.video-wrapper span {
+  position: absolute;
+  top: 2vw;       /* ~20px */
+  right: 3vw;     /* ~40px */
+  font-size: 4vw; /* ~50px */
+  color: white;
+  cursor: pointer;
+  scale: none !important;
+    z-index: 10001;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    align-items: center;
+    padding: 2vw;
+}
+
+nav .translate-button-container {
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.7vw;
+    background-color: #7a522b;
+    border-radius: 3vw;
+    padding: 0.6vw 0.7vw;
+    height: 2.9vw;
+    position: relative;
+  right: 3vw;
+}
+
+.translate-button-container .translate-button {
+    background-color: white;
+    border: 0.2vw solid black;
+    border-radius: 50%;
+    width: 2vw;
+    height: 2vw;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    font-size: 1vw;
+}
+
+main {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(assets/img/bgAsset\ 1.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    scale: 3;
+    transition: transform 0.7s ease;
+}
+
+nav span {
+    background-color: white;
+    border-radius: 100%;
+    width: 4.5vw;
+    height: 4.5vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+span i {
+    color: #70be44;
+    font-size: 3vw;
+}
+
+main img {
+    position: absolute;
+    width: 54%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.num {
+    position: fixed;
+    width: 4vw;
+    height: 4vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 40%;
+    left: 20%;
+    color: white;
+    font-size: 3vw;
+    font-weight: bolder;
+    background-color: #70be44;
+    border: 0.3vw solid #2a6036;
+    border-radius: 100%;
+    cursor: pointer;
+    transition: all ease 0.3s;
+    scale: 0;
+    z-index: 99;
+}
+
+.num:hover {
+    transform: scale(1.3);
+}
+
+.num2 {
+    top: 10%;
+    left: 43%;
+}
+
+.num3 {
+    top: 40%;
+    right: 30%;
+    left: auto;
+}
+
+.num4 {
+    bottom: 10%;
+    left: 60%;
+    top: auto;
+}
+
+.num5 {
+    bottom: 10%;
+    left: 23%;
+    top: auto;
+}
+
+main h4 {
+    position: absolute;
+    color: white;
+    width: 5%;
+    text-align: center;
+    top: 50%;
+    left: 48.2%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    font-size: 1vw;
+}
+
+main h5 {
+    position: absolute;
+    width: 12%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-size: 1vw;
+}
+
+main .img2 {
+    width: 14%;
+    left: 49%;
+}
+
+main .img3 {
+    width: 4%;
+    left: 21%;
+    top: 32%;
+    cursor: pointer;
+}
+
+main .t1 {
+    left: 21%;
+    top: 41%;
+}
+
+main .img4 {
+    width: 4%;
+    left: 55%;
+    top: 7%;
+    cursor: pointer;
+}
+
+main .t2 {
+    left: 55%;
+    top: 16%;
+    width: 7%;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+main .img5 {
+    width: 4%;
+    left: 79%;
+    top: 30%;
+    cursor: pointer;
+}
+
+main .t3 {
+    left: 79%;
+    top: 40%;
+    width: 8%;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+main .img6 {
+    width: 4%;
+    left: 75%;
+    top: 80%;
+    cursor: pointer;
+}
+
+main .t4 {
+    left: 75%;
+    top: 90%;
+    width: 9%;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+main .img7 {
+    width: 4%;
+    left: 25%;
+    top: 88%;
+    cursor: pointer;
+}
+
+main .t5 {
+    left: 25%;
+    top: 97%;
+    width: 10%;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+.img3,
+.img4,
+.img5,
+.img6,
+.img7 {
+    animation: beat 2s linear infinite;
+}
+
+@keyframes beat {
+    0% {
+        scale: 1;
+    }
+
+    50% {
+        scale: 1.1;
+    }
+
+    100% {
+        scale: 1;
+    }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>what</title>
+    <link rel="stylesheet" href="what.css">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet"> -->
+     <link href="./css/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+</head>
+<body>
+    <nav>
+        <div class="btns" style="display: flex; gap: 2vw;">
+                <span onclick="location.href = 'index.html'"><i class="ri-home-7-fill"></i></span>
+                <span onclick="location.href='problem.html'"><i class="ri-arrow-left-circle-fill"></i></span>
+        </div>
+        <h1>What is Food Wastage ?</h1>
+        <div class="translate-button-container">
+            <div class="translate-button" id="englishButton">E</div>
+            <div class="translate-button" id="hindiButton">H</div>
+            <div class="translate-button" id="gujaratiButton">G</div>
+        </div>
+    </nav>
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <div class="img-wrapper">
+                    <!-- <img src="assets/img/t1Asset 12.png" alt=""> -->
+                       <div class="iframe-container ">
+                <iframe
+                 data-src="./animation/01_HTML5Canvas.html"
+                  src=""
+                  scrolling="no"
+                  allowtransparency="true"
+                  loading="lazy"
+                  sandbox="allow-scripts allow-same-origin"
+                ></iframe>
+              </div>
+                </div>
+                <p>The leftover / uneaten food from our plates at home,
+                hotel or a social function such as birthday party, wedding,
+                get - together etc. can be termed as food wastage</p>
+            </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="djp.js"></script>
+    <script src="what.js"></script>
+</body>
+</html>

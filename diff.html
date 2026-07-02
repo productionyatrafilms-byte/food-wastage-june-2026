@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>diff</title>
+    <link rel="stylesheet" href="diff.css" />
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet"> -->
+    <link href="./css/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+  </head>
+
+  <body>
+    <nav>
+      <div class="btns" style="display: flex; gap: 2vw">
+        <span onclick="location.href = 'index.html'"
+          ><i class="ri-home-7-fill"></i
+        ></span>
+        <span onclick="location.href = 'problem.html'"
+          ><i class="ri-arrow-left-circle-fill"></i
+        ></span>
+      </div>
+      <h1>How can I bring about a change ?</h1>
+      <div class="translate-button-container">
+        <div class="translate-button" id="englishButton">E</div>
+        <div class="translate-button" id="hindiButton">H</div>
+        <div class="translate-button" id="gujaratiButton">G</div>
+      </div>
+    </nav>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="img-wrapper">
+            <!-- <img src="assets/img/t3Asset 29.png" alt=""> -->
+            <div class="iframe-container">
+              <iframe
+                data-src="./animation/14_HTML5Canvas.html"
+                src=""
+                scrolling="no"
+                allowtransparency="true"
+                loading="lazy"
+                sandbox="allow-scripts allow-same-origin"
+              ></iframe>
+            </div>
+          </div>
+          <p class="p1">
+            The practice of not wasting even a single morsel, A famous prevalent
+            tradition among Jains of cleaning the dish concept is truly
+            advisable.
+          </p>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="img-wrapper">
+            <!-- <img src="assets/img/t3Asset 30.png" alt=""> -->
+            <div class="iframe-container">
+              <iframe
+                data-src="./animation/15_HTML5Canvas.html"
+                src=""
+                scrolling="no"
+                allowtransparency="true"
+                loading="lazy"
+                sandbox="allow-scripts allow-same-origin"
+              ></iframe>
+            </div>
+          </div>
+          <p class="p2">
+            We can place signage addressing food wastage at social events.
+          </p>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="img-wrapper">
+            <!-- <img src="assets/img/t3Asset 34.png" alt=""> -->
+            <div class="iframe-container">
+              <iframe
+                data-src="./animation/16_HTML5Canvas.html"
+                src=""
+                scrolling="no"
+                allowtransparency="true"
+                loading="lazy"
+                sandbox="allow-scripts allow-same-origin"
+              ></iframe>
+            </div>
+          </div>
+          <p class="p3">
+            Give an access to the excess :If there's extra or leftover food at
+            home or a social event, it's crucial to ensure it reaches someone in
+            need on the same day."
+          </p>
+
+          <img
+            id="videobtn"
+            src="assets/img/videobtn_eng.png"
+            class="pop-animation"
+            onclick="openvideo()"
+            alt=""
+          />
+        </div>
+
+        <
+
+        <div class="swiper-slide">
+          <div class="img-wrapper">
+            <!-- <img src="assets/img/t3Asset 32.png" alt=""> -->
+            <div class="iframe-container">
+              <iframe
+                data-src="./animation/18_HTML5Canvas.html"
+                src=""
+                scrolling="no"
+                allowtransparency="true"
+                loading="lazy"
+                sandbox="allow-scripts allow-same-origin"
+              ></iframe>
+            </div>
+          </div>
+          <p class="p4">
+            Initiate change: Refrain from unnecessary extravagant displays at
+            parties, weddings, and social gatherings.
+          </p>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="img-wrapper">
+            <!-- <img src="assets/img/t2Asset 15.png" alt=""> -->
+            <div class="iframe-container">
+              <iframe
+                data-src="./animation/20_HTML5Canvas.html"
+                src=""
+                scrolling="no"
+                allowtransparency="true"
+                loading="lazy"
+                sandbox="allow-scripts allow-same-origin"
+              ></iframe>
+            </div>
+          </div>
+          <p class="p5">
+            It is essential to educate our family and friends about the issue of
+            food wastage.
+          </p>
+        </div>
+      </div>
+      <div class="swiper-button-custom-next">
+        <img src="assets/img/rightarrow.png" alt="" />
+      </div>
+      <div class="swiper-button-custom-prev">
+        <img src="assets/img/leftarrow.png" alt="" />
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="video-wrapper hidden">
+      <span onclick="closevideo1()">&times;</span>
+      <video controls src="" class=""></video>
+    </div>
+
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="djp.js"></script>
+    <script src="diff.js"></script>
+  </body>
+</html>

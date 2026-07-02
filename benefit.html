@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>benefit</title>
+    <link rel="stylesheet" href="benefit.css" />
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet"> -->
+    <link href="./css/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+  </head>
+
+  <body>
+    <nav>
+      <div class="btns" style="display: flex; gap: 2vh">
+        <span onclick="location.href = 'index.html'"
+          ><i class="ri-home-7-fill"></i
+        ></span>
+        <span onclick="history.back()"
+          ><i class="ri-arrow-left-circle-fill"></i
+        ></span>
+      </div>
+      <h1>Benefits</h1>
+      <div class="translate-button-container">
+        <div class="translate-button" id="englishButton">E</div>
+        <div class="translate-button" id="hindiButton">H</div>
+        <div class="translate-button" id="gujaratiButton">G</div>
+      </div>
+    </nav>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="img-wrapper">
+            <img src="assets/img/iconsAsset 16.png" alt="" />
+          </div>
+          <p class="p1">
+            Health : The mixture of saliva & water turns into digestive juice.
+            The mixture protects us against digestion related diseases
+          </p>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="img-wrapper">
+            <img src="assets/img/iconsAsset 17.png" alt="" />
+          </div>
+          <p class="p2">
+            Water : After meal, we use water for drinking, washing hands &
+            plates. Thus we consume water for 3 different activities and in more
+            quality. This practice helps us to save water
+          </p>
+        </div>
+        <div class="swiper-slide">
+          <div class="img-wrapper">
+            <img src="assets/img/iconsAsset 18.png" alt="" />
+          </div>
+          <p class="p3">
+            Zero Wastage : This practice helps ensure zero wastage of food
+          </p>
+        </div>
+      </div>
+      <div class="swiper-button-custom-next">
+        <img src="assets/img/iconsAsset 5.png" alt="" />
+      </div>
+      <div class="swiper-button-custom-prev">
+        <img src="assets/img/iconsAsset 4.png" alt="" />
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="djp.js"></script>
+    <script src="benefit.js"></script>
+  </body>
+</html>

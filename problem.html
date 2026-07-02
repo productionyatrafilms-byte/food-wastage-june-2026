@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>problem</title>
+    <link rel="stylesheet" href="problem.css" />
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet"> -->
+    <link href="./css/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+  </head>
+  <body>
+    <main>
+      <img class="img1" src="assets/img/pathAsset 4.png" alt="" />
+      <img class="img2" src="assets/img/title unitAsset 2.png" alt="" />
+      <img
+        onclick="location.href = 'what.html'"
+        class="img3"
+        src="assets/img/t1Asset 7.png"
+        alt=""
+      />
+      <img
+        onclick="location.href = 'stats.html'"
+        class="img4"
+        src="assets/img/t2Asset 9.png"
+        alt=""
+      />
+      <img
+        onclick="location.href = 'disad.html'"
+        class="img5"
+        src="assets/img/t3Asset 22.png"
+        alt=""
+      />
+      <img
+        onclick="location.href = 'diff.html'"
+        class="img6"
+        src="assets/img/t3Asset 28.png"
+        alt=""
+      />
+      <img
+        onclick="location.href = 'camp.html'"
+        class="img7"
+        src="assets/img/t3Asset 36.png"
+        alt=""
+      />
+      <h4>Food Wastage</h4>
+      <h5 class="t1">What is food wastage ?</h5>
+      <h5 class="t2">Statistics on food wastage</h5>
+      <h5 class="t3">Disadvantages of food wastage</h5>
+      <h5 class="t4">How can I bring about a change ?</h5>
+      <h5 class="t5">Different campaigns / traditions</h5>
+
+      <img
+        id="videobtn"
+        src="assets/img/videobtn_eng.png"
+        class="pop-animation"
+        onclick="openvideo()"
+        alt=""
+      />
+
+      <img
+        id="videobtn2"
+        src="assets/img/videobtn_eng.png"
+        class="pop-animation"
+        onclick="openvideo2()"
+        alt=""
+      />
+    </main>
+
+    <div class="video-wrapper hidden">
+      <span onclick="closevideo()">&times;</span>
+      <video controls src="" class="pop-animation"></video>
+    </div>
+    <span class="num num1">1</span>
+    <span class="num num2">2</span>
+    <span class="num num3">3</span>
+    <span class="num num4">4</span>
+    <span class="num num5">5</span>
+    <nav>
+      <span onclick="history.back()"
+        ><i class="ri-arrow-left-circle-fill"></i
+      ></span>
+      <div class="translate-button-container">
+        <div class="translate-button" id="englishButton">E</div>
+        <div class="translate-button" id="hindiButton">H</div>
+        <div class="translate-button" id="gujaratiButton">G</div>
+      </div>
+    </nav>
+    <script src="problem.js"></script>
+    <script src="djp.js"></script>
+  </body>
+</html>

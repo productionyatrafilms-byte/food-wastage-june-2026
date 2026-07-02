@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    screens: {
+                        "3xl": "1920px",
+                        // => @media (min-width: 1920px) { ... }
+                    },
+                },
+            },
+        };
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <title>benefits of energy conservation</title>
+    <style>
+        #draggable {
+            pointer-events: auto;
+            /* Enable pointer events on the draggable dot */
+        }
+
+        .non-draggable {
+            pointer-events: none;
+            /* Disable pointer events on the non-draggable red div */
+        }
+    </style>
+
+<style>
+    @media (min-width: 2559px) {
+        .btns {
+            top: 40rem !important;
+            gap: 40rem !important;
+            left: 69% !important;
+        }
+    }
+</style>
+
+<style>
+    .dot.activedot {
+        opacity: 1 !important;
+    }
+    .pagination {
+        position: fixed;
+        left: 69%;
+        bottom: 5%;
+        transform: translateX(-50%);
+        z-index: 99;
+        display: flex;
+        gap: 1.25rem;
+    }
+</style>
+
+</head>
+
+<body id="body">
+    <div class="h-screen overflow-hidden">
+        <div class="flex justify-center">
+            <div class="relative w-screen">
+                <!-- bg-image -->
+
+                <img src="assets/bg-img.png" alt="error" class="w-full h-full object-cover">
+                <!-- bg-doodle image -->
+                <div class="absolute top-0 left-0 w-full h-full">
+                    <img src="assets/bg doodle.png" alt="error" class="w-full h-full object-cover">
+                </div>
+                <!-- Radio Button Based Language Select -->
+                <div id="langSelect"
+                    class="absolute right-0 top-2 z-[120] md:right-2 lg:top-6 lg:right-[3%] xl:right-[3%] xl:top-6 2xl:top-9   "
+                    style="font-family: customFont;">
+                    <div id="language"
+                        class="rounded-full px-1 text-center flex place-items-center scale-50 md:scale-75 lg:scale-100 2xl:scale-125 ">
+
+                        <label class=" cursor-pointer "><input type="radio" onClick="val('English')" name="lang" id="en"
+                                value="English" /><span
+                                class="grid place-items-center rounded-[100%] w-[30px] h-[30px] text-center">E</span>
+                        </label>
+
+                        <label class="  cursor-pointer"><input type="radio" onClick="val('Hindi')" name="lang" id="hi"
+                                value="Hindi" /><span
+                                class="grid place-items-center rounded-[100%] w-[30px] h-[30px] text-center">H</span>
+                        </label>
+                        <label class=" cursor-pointer"><input type="radio" onClick="val('Gujrati')" name="lang" id="gu"
+                                value="Gujrati" /><span
+                                class="grid place-items-center rounded-[100%] w-[30px] h-[30px] text-center">G</span>
+                        </label>
+                    </div>
+                </div>
+                <!--back-image  -->
+                <div id="homeIcon"
+                    class="absolute w-[4%] left-[3%] top-[3%] z-[120] hover:scale-105 ease-in-out duration-300">
+                    <a href="index.html">
+                        <img src="assets/home.png" class="w-full cursor-pointer" alt="">
+                    </a>
+                </div>
+                <!--main_title -->
+                <div class="absolute top-0 z-10 w-full h-[15%] flex justify-center items-center ">
+                    <h1 id="title_text"
+                        class="text-white text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold capitalize">
+                    </h1>
+                </div>
+                <!-- main_icon -->
+                <div class="absolute top-[-13%] w-full h-full z-10 ">
+                    <img src="assets/link_3_main_img.png" alt="error" class="w-full h-full">
+                </div>
+                <!-- arc image -->
+                <div class="absolute top-[-15%] w-full h-full z-10 ">
+                    <img id="calculation" src="assets/arc home.png" alt="error" class="w-full h-full">
+                </div>
+                <!-- text image -->
+                <div class="absolute bottom-[17%] w-[27%] md:w-[27%] left-[13%] z-10">
+                    <div class="relative w-full h-full cursor-pointer hover:scale-105 ease-in-out duration-300">
+                        <img src="assets/link_box_visible.png" class="w-full h-full" alt="">
+                        <div class="absolute top-0 left-[10%] h-[100%] w-[90%] flex justify-center place-items-center">
+                            <p id="link3_title"
+                                class="text-center font-bold text-xs sm:text-xs md:text-sm lg:text-xl xl:text-2xl 2xl:text-3xl 3xl:text-4xl capitalize ">
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- points content box -->
+                <div class="absolute top-[-20%] left-0 w-full h-full">
+                    <img class="absolute top-[10%] w-full h-full object-cover" src="assets/content-box.png" alt="">
+                    <div class="btns flex gap-[25rem] absolute z-[99] left-[69.7%] top-[25rem] translate-x-[-50%]">
+                        <button class="w-12 h-12 rounded-full cursor-pointer" onclick="prevSlide()">
+                            <img src="assets/navleft.png" class="w-full h-full object-contain object-center" alt="">
+                        </button>
+                        <button class="w-12 h-12 rounded-full cursor-pointer" onclick="nextSlide()">
+                            <img src="assets/navright.png" class="w-full h-full object-contain object-center" alt="">
+                        </button>
+                    </div>
+                    <!-- points -->
+
+                    <div class="pagination flex gap-5 fixed z-[99] left-[69%] bottom-[5%] translate-x-[-50%]">
+                        <div class="dot dot1 w-4 h-4 rounded-full bg-white opacity-[.2]"></div>
+                        <div class="dot dot2 w-4 h-4 rounded-full bg-white opacity-[.2]"></div>
+                        <div class="dot dot3 w-4 h-4 rounded-full bg-white opacity-[.2]"></div>
+                    </div>
+
+                    <!-- slide 1 -->
+                    <div id="slide1" class="absolute top-0 left-0 w-full h-full fade">
+
+                        <div class="absolute top-[30%] left-[60%] h-[35%]">
+                            <div class="flex h-full w-full justify-center ">
+                                <img src="assets/link_3_img_1.png" alt="error" class="h-full w-auto">
+                            </div>
+
+                        </div>
+
+                        <div class="absolute top-[70%] left-[46.9%] h-[26%] w-[42%]">
+                            <div class="w-full h-full flex justify-center place-items-center text-center">
+                                <p id="link3_text1"
+                                    class="text-white text-[0.5rem] leading-[0.75rem] sm:text-xs md:text-sm lg:text-lg xl:text-2xl 2xl:text-3xl 3xl:text-4xl">
+                                    <!-- text here -->
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- slide 3 -->
+                    <div id="slide3" class="absolute top-0 left-0 w-full h-full hidden fade">
+
+                        <div class="absolute top-[30%] left-[60%] h-[35%]">
+                            <div class="flex h-full w-full justify-center ">
+                                <img src="assets/link_3_img_3.png" alt="error" class="h-full w-auto">
+                            </div>
+
+                        </div>
+
+                        <div class="absolute top-[70%] left-[46.9%] h-[26%] w-[42%]">
+                            <div class="w-full h-full flex justify-center place-items-center text-center">
+                                <p id="link3_text3"
+                                    class="text-white text-[0.5rem] leading-[0.75rem] sm:text-xs md:text-sm lg:text-lg xl:text-2xl 2xl:text-3xl 3xl:text-4xl">
+                                    <!-- text here -->
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- slide 4 -->
+                    <div id="slide4" class="absolute top-0 left-0 w-full h-full hidden fade">
+
+                        <div class="absolute top-[30%] left-[60%] h-[35%]">
+                            <div class="flex h-full w-full justify-center ">
+                                <img src="assets/link_3_img_4.png" alt="error" class="h-full w-auto">
+                            </div>
+
+                        </div>
+
+                        <div class="absolute top-[70%] left-[46.9%] h-[26%] w-[42%]">
+                            <div class="w-full h-full flex justify-center place-items-center text-center">
+                                <p id="link3_text4"
+                                    class="text-white text-[0.5rem] leading-[0.75rem] sm:text-xs md:text-sm lg:text-lg xl:text-2xl 2xl:text-3xl 3xl:text-4xl">
+                                    <!-- text here -->
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <div id="coordinates"></div>
+
+            </div>
+        </div>
+    </div>
+      <div class="pages fixed top-1/2 right-10 translate-y-[-50%] z-[99] flex flex-col gap-5">
+        <button id="num1" onclick="location.href = 'what_is_energy_conservation.html'" class="w-10 h-10 text-white border-2 border-white rounded-full text-3xl hover:bg-white hover:text-blue-950 transition-all duration-200">1</button>
+        <button id="num2" onclick="location.href = 'why_should_we_conserve_energy.html'" class="w-10 h-10 text-white border-2 border-white rounded-full text-3xl hover:bg-white hover:text-blue-950 transition-all duration-200">2</button>
+        <button id="num3" onclick="location.href = 'benefits_of_energy_conservation.html'" class="w-10 h-10 border-2 border-white rounded-full text-3xl bg-white text-blue-950 transition-all duration-200">3</button>
+        <button id="num4" onclick="location.href = 'energy_fact.html'" class="w-10 h-10 text-white border-2 border-white rounded-full text-3xl hover:bg-white hover:text-blue-950 transition-all duration-200">4</button>
+        <button id="num5" onclick="location.href = 'how_can_we_conserve_energy.html'" class="w-10 h-10 text-white border-2 border-white rounded-full text-3xl hover:bg-white hover:text-blue-950 transition-all duration-200">5</button>
+    </div>
+    <script src="./json/data.js"></script>
+    <script>
+        if (window.innerHeight > window.innerWidth) {
+            alert("Please use Landscape!");
+        }
+
+        // let data = {};
+
+        // radiobutton function
+
+        let English = document.getElementById("en");
+        let Hindi = document.getElementById("hi");
+        let Gujrati = document.getElementById("gu");
+
+        var lang = localStorage.getItem("language");
+        if (!lang) {
+            localStorage.setItem("language", "English")
+            document.getElementById('body').style.setProperty("font-family", 'customFont');
+            var lang = localStorage.getItem("language");
+        }
+
+        if (lang === "English") {
+            document.getElementById('body').style.setProperty("font-family", 'customFont');
+
+            English.checked = true;
+            Hindi.checked = false;
+            Gujrati.checked = false;
+
+        }
+        if (lang === "Hindi") {
+
+            document.getElementById('body').style.setProperty("font-family", 'hindi');
+            document.getElementById('body').classList.add("font-semibold");
+
+            English.checked = false;
+            Hindi.checked = true;
+            Gujrati.checked = false;
+
+        }
+
+        if (lang === "Gujrati") {
+
+            document.getElementById('body').style.setProperty("font-family", 'gujratiFont');
+            document.getElementById('body').classList.add("font-semibold");
+
+            English.checked = false;
+            Hindi.checked = false;
+            Gujrati.checked = true;
+
+        }
+
+
+        function val(selectLang) {
+
+            var d = selectLang;
+            localStorage.removeItem("language");
+            localStorage.setItem("language", d);
+            lang = localStorage.getItem("language");
+
+            document.getElementById("title_text").innerHTML = data[lang].home_title;
+            document.getElementById("link3_title").innerHTML = data[lang].slide_link3_title;
+            document.getElementById("link3_text1").innerHTML = data[lang].link3_slide1_text;
+            document.getElementById("link3_text3").innerHTML = data[lang].link3_slide3_text;
+            document.getElementById("link3_text4").innerHTML = data[lang].link3_slide4_text;
+            document.getElementById("num1").innerHTML = data[lang].num1;
+            document.getElementById("num2").innerHTML = data[lang].num2;
+            document.getElementById("num3").innerHTML = data[lang].num3;
+            document.getElementById("num4").innerHTML = data[lang].num4;
+            document.getElementById("num5").innerHTML = data[lang].num5;
+
+            if (lang === "English") {
+
+                document.getElementById('body').style.setProperty("font-family", 'customFont');
+
+                document.getElementById('body').classList.remove("font-semibold");
+
+            }
+
+            if (lang === "Hindi") {
+
+                document.getElementById('body').style.setProperty("font-family", 'hindi');
+
+                document.getElementById('body').classList.add("font-semibold");
+
+            }
+
+            if (lang === "Gujrati") {
+
+                document.getElementById('body').style.setProperty("font-family", 'gujratiFont');
+
+                document.getElementById('body').classList.add("font-semibold");
+
+            }
+
+        }
+
+        // fetch('json/data.json')
+        //     .then((response) => response.json())
+        //     .then((json) => {
+        //         data = json;
+        document.getElementById("title_text").innerHTML = data[lang].home_title;
+        document.getElementById("link3_title").innerHTML = data[lang].slide_link3_title;
+
+        document.getElementById("link3_text1").innerHTML = data[lang].link3_slide1_text;
+        document.getElementById("link3_text3").innerHTML = data[lang].link3_slide3_text;
+        document.getElementById("link3_text4").innerHTML = data[lang].link3_slide4_text;
+        document.getElementById("num1").innerHTML = data[lang].num1;
+            document.getElementById("num2").innerHTML = data[lang].num2;
+            document.getElementById("num3").innerHTML = data[lang].num3;
+            document.getElementById("num4").innerHTML = data[lang].num4;
+            document.getElementById("num5").innerHTML = data[lang].num5;
+
+
+        // });
+
+    </script>
+    <script>
+
+        function showSlide(slideNumber) {
+            // Hide all slides
+            document.getElementById("slide1").classList.add('hidden');
+            document.getElementById("slide3").classList.add('hidden');
+            document.getElementById("slide4").classList.add('hidden');
+
+            // Show the selected slide
+            document.getElementById("slide" + slideNumber).classList.remove('hidden');
+            
+            // Update navigation buttons visibility
+            updateNavButtons(slideNumber, totalSlides);
+
+            
+            if (slideNumber === 1) {
+                dot1.classList.add('activedot');
+                dot2.classList.remove('activedot');
+                dot3.classList.remove('activedot');
+            } else if (slideNumber === 3) {
+                dot1.classList.remove('activedot');
+                dot2.classList.add('activedot');
+                dot3.classList.remove('activedot');
+            } else {
+                dot1.classList.remove('activedot');
+                dot2.classList.remove('activedot');
+                dot3.classList.add('activedot');
+            }
+        }
+
+        let currentSlide = 1;
+        const totalSlides = 4;
+        
+        // Select dot elements
+        const dot1 = document.querySelector('.dot1');
+        const dot2 = document.querySelector('.dot2');
+        const dot3 = document.querySelector('.dot3');
+        
+        // Initialize button visibility and dots on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateNavButtons(currentSlide, totalSlides);
+            // Set first dot as active initially
+            dot1.classList.add('activedot');
+        });
+
+        function nextSlide() {
+            const skipSlides = [2];
+            if (currentSlide < totalSlides) {
+                let next = currentSlide + 1;
+                while (skipSlides.includes(next) && next < totalSlides) {
+                    next++;
+                }
+                if (next <= totalSlides) {
+                    currentSlide = next;
+                    showSlide(currentSlide);
+                    updateNavButtons(currentSlide, totalSlides);
+                }
+            }
+        }
+
+        function prevSlide() {
+            const skipSlides = [2];
+            if (currentSlide > 1) {
+                let prev = currentSlide - 1;
+                while (skipSlides.includes(prev) && prev > 1) {
+                    prev--;
+                }
+                if (prev >= 1) {
+                    currentSlide = prev;
+                    showSlide(currentSlide);
+                    updateNavButtons(currentSlide, totalSlides);
+                }
+            }
+        }
+        
+        function updateNavButtons(currentSlide, totalSlides) {
+            const prevButton = document.querySelector('button[onclick="prevSlide()"]');
+            const nextButton = document.querySelector('button[onclick="nextSlide()"]');
+            
+            // Hide previous button on first slide
+            if (currentSlide === 1) {
+                prevButton.style.visibility = 'hidden';
+            } else {
+                prevButton.style.visibility = 'visible';
+            }
+            
+            // Hide next button on last slide
+            if (currentSlide === totalSlides) {
+                nextButton.style.visibility = 'hidden';
+            } else {
+                nextButton.style.visibility = 'visible';
+            }
+        }
+
+        // Add keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                prevSlide();
+            } else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+                nextSlide();
+            }
+        });
+
+    </script>
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            let a = document.getElementById('calculation');
+
+            let time1 = document.getElementById("slide1");
+            let time3 = document.getElementById("slide3");
+            let time4 = document.getElementById("slide4");
+
+            let sun1 = document.getElementById("morningSun");
+
+            let elementWidth;
+            let elementHeight;
+
+            if (a) {
+                elementWidth = a.offsetWidth;
+                elementHeight = a.offsetHeight;
+            }
+
+            const draggable = document.getElementById("draggable");
+            const path = document.querySelector(".path");
+            let isDragging = false;
+
+            // intial angle 
+            let angle = -1.541;
+            let lastY;
+
+            // let lastY = -0.582;
+
+            // Set initial position of the draggable div based on the trajectory start
+
+            const centerX = elementWidth / 3.87;
+            const centerY = elementHeight / 1.9;
+
+            const radius = (Math.min(centerX, centerY) / 1.65);
+
+            const initialX = centerX + radius * Math.cos(angle);
+            const initialY = centerY + radius * Math.sin(angle);
+            draggable.style.transform = `translate(${initialX}px, ${initialY}px)`;
+
+            const innerWidth = window.addEventListener('resize', function () {
+                if (a) {
+
+                    elementWidth = a.offsetWidth;
+                    elementHeight = a.offsetHeight;
+
+                    const centerX = elementWidth / 3.87;
+                    const centerY = elementHeight / 1.9;
+
+                    const radius = (Math.min(centerX, centerY) / 1.65);
+
+                    const initialX = centerX + radius * Math.cos(angle);
+                    const initialY = centerY + radius * Math.sin(angle);
+                    draggable.style.transform = `translate(${initialX}px, ${initialY}px)`;
+
+                }
+
+            });
+
+            draggable.addEventListener("mousedown", (e) => {
+                isDragging = true;
+                lastY = e.clientY;
+            });
+
+            document.addEventListener("mousemove", (e) => {
+                if (!isDragging) return;
+                handleMove(e.clientX, e.clientY);
+            });
+
+            document.addEventListener("mouseup", () => {
+                isDragging = false;
+            });
+
+            draggable.addEventListener(
+                "touchstart",
+                (e) => {
+                    e.preventDefault();
+                    isDragging = true;
+                    lastY = e.touches[0].clientY;
+                },
+                { passive: false }
+            );
+
+            document.addEventListener(
+                "touchmove",
+                (e) => {
+                    if (!isDragging) return;
+                    e.preventDefault();
+                    const touch = e.touches[0];
+                    handleMove(touch.clientX, touch.clientY);
+                },
+                { passive: false }
+            );
+
+            document.addEventListener("touchend", () => {
+                isDragging = false;
+            });
+
+            function handleMove(clientX, clientY) {
+
+                const shiftAmountX = -0;  // Adjust this value to control the shift along the X-axis
+                const shiftAmountY = 0;    // Adjust this value to control the shift along the Y-axis
+
+                const centerX = (elementWidth / 3.87) + shiftAmountX;;
+                const centerY = (elementHeight / 1.9) + shiftAmountY;
+
+                const radius = (Math.min(centerX, centerY) / 1.65);
+
+                const mouseX = clientX - centerX;
+                const mouseY = clientY - centerY;
+
+                const deltaY = clientY - lastY;
+                const angleDelta = deltaY / radius;
+
+                angle += angleDelta;
+
+                const minAngle = -1.541;
+
+                const maxAngle = 1.575;
+
+                angle = Math.max(minAngle, Math.min(maxAngle, angle));
+
+                const newX = centerX + radius * Math.cos(angle);
+                const newY = centerY + radius * Math.sin(angle);
+
+                draggable.style.transform = `translate(${newX}px, ${newY}px)`;
+                path.style.height = `${centerY - newY}px`;
+                path.style.transform = `translate(${centerX}px, ${newY}px) rotate(${angle}rad)`;
+
+                lastY = clientY;
+
+                if (angle >= -1.541 && angle < -1.441) {
+                    timeLapse(1);
+                }
+                if (angle >= -0.588 && angle < -0.368) {
+                    timeLapse(2);
+                }
+                if (angle >= 0.354 && angle <= 0.574) {
+                    timeLapse(3);
+                }
+                if (angle >= 1.472 && angle <= 1.575) {
+                    timeLapse(4);
+                }
+
+
+            }
+
+            function timeLapse(time) {
+                if (time === 1) {
+                    time1.classList.remove('hidden');
+                    time2.classList.add('hidden');
+                    time3.classList.add('hidden');
+                    time4.classList.add('hidden');
+
+                }
+                if (time === 2) {
+                    time1.classList.add('hidden');
+                    time2.classList.remove('hidden');
+                    time3.classList.add('hidden');
+                    time4.classList.add('hidden');
+
+                }
+                if (time === 3) {
+                    time1.classList.add('hidden');
+                    time2.classList.add('hidden');
+                    time3.classList.remove('hidden');
+                    time4.classList.add('hidden');
+
+                }
+                if (time === 4) {
+                    time1.classList.add('hidden');
+                    time2.classList.add('hidden');
+                    time3.classList.add('hidden');
+                    time4.classList.remove('hidden');
+
+                }
+
+            }
+        });
+
+    </script>
+
+    <script src="djp.js"></script>
+
+</body>
+
+</html>

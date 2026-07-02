@@ -1,0 +1,113 @@
+ * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    width: 100vw; 
+    height: 100vh;
+    background-image: url('assets/img/bgArtboard\ 1.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0vw 3vw;
+    position: relative;
+}
+
+nav h1 {
+    position: absolute;
+    top: 0vh;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav .translate-button-container {
+    margin-left: auto;
+}
+
+nav .translate-button-container {
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.7vw;
+    background-color: #7a522b;
+    border-radius: 3vw;
+    padding: 0.6vw 0.7vw;
+    height: 2.9vw;
+    position: relative;
+  right: 3vw;
+}
+
+.translate-button-container .translate-button {
+    background-color: white;
+    border: 0.2vw solid black;
+    border-radius: 50%;
+    width: 2vw;
+    height: 2vw;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    font-size: 1vw;
+}
+
+h1 {
+    background-color: white;
+    border: 0.4vw solid #7a522b;
+    border-radius: 3vw;
+    padding: 1vw 5vw;
+    font-size: 4vw;
+}
+
+.container {
+    width: 98%;
+    height: 95%;
+    border: 0.9vw solid #a67c52;
+    padding: 1vw 0vw;
+}
+
+.cardswrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10vw;
+}
+
+.card {
+    width: 35%;
+    height: 45vh;
+    border-radius: 3vw;
+    background-image: url(assets/img/bgAsset\ 5.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    padding-top: 1vw;
+    cursor: pointer;
+}
+
+.card2 {
+    background-image: url(assets/img/homecard2.png);
+}
+
+.card h2 {
+    text-align: center;
+    font-size: 3vw;
+    font-weight: 800;
+}
